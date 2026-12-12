@@ -74,6 +74,13 @@
     .person small{font-size:11px;color:var(--muted)}
     .person .verified{color:var(--teal);font-size:19px;margin-left:4px}
     .hero-actions{justify-content:flex-start;gap:10px}
+    .project-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:18px}
+    .project-actions .button{min-width:190px}
+    .project-actions .button-project{background:#17103e;color:#fff}
+    .project-actions .button-profile{background:#fff;color:#07555f;border:1px solid #c8ddd9}
+    .project-actions .button-css{background:#4a2d86;color:#fff}
+    .project-actions .button-js{background:#df2f76;color:#fff}
+    .project-actions .button-lab{background:#a8ce00;color:#153b3f}
     .hero-phone{margin-top:22px;color:#708588;font-size:12px;display:flex;gap:8px;align-items:center}
     .hero-phone b{color:var(--ink)}
     .pulse{width:8px;height:8px;border-radius:50%;background:#32aa81;box-shadow:0 0 0 4px #dff3ea}
@@ -377,6 +384,7 @@
     }
     @media(max-width:650px){
       .wrap{width:min(100% - 32px,480px)}
+      .project-actions{display:grid;grid-template-columns:1fr}.project-actions .button{width:100%;min-width:0}
       .top .wrap{justify-content:center}.top .top-address{display:none}
       .nav{height:64px;gap:8px}.menu-toggle{display:block;margin-left:auto}
       .nav-links{display:none;position:absolute;left:0;right:0;top:64px;padding:10px 20px 20px;background:white;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #193c3510}
@@ -498,7 +506,7 @@
     </div></div></section>
 
     <section class="contact" id="contact"><div class="wrap contact-layout"><div class="contact-copy"><div class="eyebrow eyebrow-light"><i class="dot"></i> KẾT NỐI VỚI DƯỢC SĨ YẾN </div><h2>Sức khỏe của bạn<br>bắt đầu từ <em>một lời hỏi.</em></h2><p>Đừng ngần ngại kết nối khi bạn cần thêm thông tin hoặc muốn đặt lịch trò chuyện.</p><div class="contact-links"><a class="contact-link" href="tel:0976143411"><span class="contact-icon">☎</span><small>HOTLINE</small><b>0976 143 411</b><span>↗</span></a><a class="contact-link" href="mailto:contact@yenpharma.vn"><span class="contact-icon">✉</span><small>EMAIL</small><b>contact@yenpharma.vn</b><span>↗</span></a></div></div><div class="map"><span class="map-pin"><b>Y+</b></span><span class="map-label"><b>YenPharma</b><small>929 Trần Hưng Đạo</small></span><a class="map-address" href="https://maps.google.com/?q=929+Tr%E1%BA%A7n+H%C6%B0ng+%C4%90%E1%BA%A1o+Ph%C6%B0%E1%BB%9Dng+Ch%E1%BB%A3+Qu%C3%A1n+TP+H%E1%BB%93+Ch%C3%AD+Minh" target="_blank" rel="noopener"><span><b>929 Trần Hưng Đạo, Phường Chợ Quán</b><small>Thành phố Hồ Chí Minh</small></span><span class="direction">Chỉ đường&nbsp; ↗</span></a></div></div></section>
-    <section class="section" id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow"><i class="dot"></i> BÀI TẬP THỰC HÀNH</div><h2>Các dự án <em>web</em></h2></div><p class="section-lead">Khám phá các bài thực hành CSS và JavaScript.</p></div><div class="hero-actions"><a class="button outline" href="./CSS-CoBan/index.html">CSS cơ bản →</a><a class="button outline" href="./JavaScript-Labs/index.html">JavaScript Labs →</a></div></div></section>
+    <section class="section" id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow"><i class="dot"></i> BÀI TẬP THỰC HÀNH</div><h2>Các dự án <em>web</em></h2></div><p class="section-lead">Khám phá các bài thực hành CSS và JavaScript.</p></div><div class="project-actions"><a class="button button-project" href="#projects">Khám phá dự án&nbsp; ↓</a><a class="button button-profile" href="#about">Xem hồ sơ của mình&nbsp; ↗</a><a class="button button-css" href="./CSS-CoBan/index.html">Bài thực hành CSS cơ bản&nbsp; →</a><a class="button button-js" href="./JavaScript-Labs/index.html">Bài thực hành JavaScript&nbsp; →</a><a class="button button-lab" href="./CSS-CoBan/Lab04/index.html">Danh sách Lab 04&nbsp; →</a></div></div></section>
   </main>
   <footer>
     <div class="wrap footer-main">
