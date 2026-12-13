@@ -1,0 +1,28 @@
+div.entry {
+ background-color: #FFF8DC;
+}
+
+div.entryContent {
+ background-color: #F0F8FF;
+}
+
+h1 span {
+  color: #8B0000;
+  font-size: 1.5em;
+
+}
+
+/* Bước 3: h1 span chuyển từ inline sang block (xem phần h1 span ở trên) */
+h1 span {
+  display: block;
+}
+
+/* Bước 4: các li hiển thị trên một dòng */
+li {
+  display: inline;
+}
+
+/* Bước 5: ảnh trong div chuyển thành block */
+div img {
+  display: block;
+}
